@@ -6,6 +6,12 @@
 
 Dragoman is a translation layer that runs Apple's macOS 27 on x86-64 PCs.
 
+## Supported macOS versions
+
+| macOS | Status | Notes |
+|---|---|---|
+| 27 | Supported | Tested with macOS 27.2. Other 27 builds are accepted with a warning. |
+
 Dragoman is a fork of **Stela**. Its original author has removed the code from
 the original repository and archived it. This organization continues the work
 under the Dragoman name.
