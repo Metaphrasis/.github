@@ -1,7 +1,10 @@
 # Dragoman
 
-Dragoman is a translation layer that runs Apple's macOS on x86-64 PCs. It is the
-new name of the project previously called Stela.
+Dragoman is a translation layer that runs Apple's macOS on x86-64 PCs.
+
+Dragoman is a fork of **Stela**. Its original author has removed the code from
+the original repository and archived it. This organization continues the work
+under the Dragoman name.
 
 ## What is in this organization
 
