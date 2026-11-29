@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Metaphrasis/.github/main/profile/assets/stela-icon.png" alt="Dragoman logo" width="96">
+  <img src="https://raw.githubusercontent.com/Metaphrasis/.github/main/profile/assets/dragoman.png" alt="Dragoman logo" width="96">
 </p>
 
 # Dragoman
