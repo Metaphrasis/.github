@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Metaphrasis/.github/main/profile/assets/stela-icon.png" alt="Dragoman logo" width="96">
+</p>
+
 # Dragoman
 
 Dragoman is a translation layer that runs Apple's macOS on x86-64 PCs.
